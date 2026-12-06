@@ -1,8 +1,12 @@
 # Implementing Adaptive Virtual Texture in HDRP
+
+[![中文](https://img.shields.io/badge/_%E4%B8%AD%E6%96%87-current-blue)](README.md)
+[![English](https://img.shields.io/badge/_English-available-green)](README.en.md)
+
 ![alt text](Docs/image.png)
 ### 摘要
 项目上线了，终于有时间重新梳理，再次复习一下之前的工作，记录一下实现AVT过程中遇到的细节，顺便开源了核心实现，抛砖引玉。希望大佬们多多开源好东西出来大家一起学习进步。
-- https://github.com/lifangjie/HDRPVirtualTexture
+- https://github.com/lfj200411/HDRPVirtualTexture
 ### 正文
 不熟悉Virtual Texture概念和上下文的读者，可以先参阅前辈们的分享，附在文末。
 
@@ -74,7 +78,7 @@ AVT的思想就是把Virtual Image本身也看成一个动态图集，运行时�
 - 每帧最多同时Bake 16个physical page：
 ![alt text](Docs/image-26.png)
 ### Repo地址：
-- https://github.com/lifangjie/HDRPVirtualTexture
+- https://github.com/lfj200411/HDRPVirtualTexture
 ### Reference：
 - By 李兵：https://zhuanlan.zhihu.com/p/138484024
 - Chen, K. "Adaptive virtual texture rendering in far cry 4." Game Developers Conference. 2015.
